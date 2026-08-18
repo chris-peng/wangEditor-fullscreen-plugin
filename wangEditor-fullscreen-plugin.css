@@ -13,6 +13,10 @@
 	text-decoration: none;
 }
 
+.w-e-text-container a {
+	text-decoration: none !important;
+}
+
 .fullscreen-editor {
 	position: fixed !important;
 	width: 100% !important;
